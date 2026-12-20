@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-oceano-950: #0a1016;
+  --color-oceano-900: #0e161e;
+  --color-oceano-850: #141f2a;
+  --color-oceano-800: #1b2937;
+  --color-oceano-700: #26394c;
+  --color-latao-400: #e7b963;
+  --color-latao-500: #d9a441;
+  --color-latao-600: #bd882a;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #0d141b;
+    color: #e6edf3;
+    touch-action: none;
+  }
+
+  /* Sliders refinados e discretos no tema cartográfico escuro */
+  input[type="range"].slider-atlas {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 4px;
+    border-radius: 2px;
+    background: #233344;
+    outline: none;
+    cursor: pointer;
+  }
+
+  input[type="range"].slider-atlas::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #e7b963;
+    border: 2px solid #0e161e;
+    cursor: pointer;
+    transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  input[type="range"].slider-atlas::-webkit-slider-thumb:hover {
+    transform: scale(1.16);
+  }
+
+  input[type="range"].slider-atlas::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #e7b963;
+    border: 2px solid #0e161e;
+    cursor: pointer;
+    transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  input[type="range"].slider-atlas:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 3px rgba(231, 185, 99, 0.35);
+  }
+
+  /* Barra de rolagem fina dentro do painel lateral */
+  .scroll-fino {
+    scrollbar-width: thin;
+    scrollbar-color: #293c4f transparent;
+  }
+
+  .scroll-fino::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .scroll-fino::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scroll-fino::-webkit-scrollbar-thumb {
+    background-color: #293c4f;
+    border-radius: 3px;
+  }
+
+  .scroll-fino::-webkit-scrollbar-thumb:hover {
+    background-color: #39526b;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

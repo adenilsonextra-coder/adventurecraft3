@@ -1,0 +1,8 @@
+{
+  "name": "Remix Arquipélago",
+  "description": "Gerador procedural determinístico de ilhas isométricas com biomas causais, hidrologia e renderização WebGL em Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
